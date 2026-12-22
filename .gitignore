@@ -1,0 +1,17 @@
+# IDE configurations
+.idea
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# Build output
+_site
+
+# NPM dependencies
+node_modules
+
+# Misc
+*~
+.DS_Store
+Thumbs.db

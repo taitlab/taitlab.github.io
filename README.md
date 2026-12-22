@@ -8,13 +8,15 @@ TaitLab 是个人品牌名称，站点用于展示旗下 App 项目（当前为 
 
 ```text
 .
-├── index.html                  # 品牌首页（项目 / 关于 / 联系）
+├── index.html                  # 品牌首页（项目 / 流程 / 技术栈 / 设计原则 / 反馈 / 动态 / 联系）
 ├── projects/
-│   └── scanqr/index.html       # ScanQR 项目页
+│   └── scanqr/index.html       # ScanQR 项目页（功能 / 对比 / 场景 / FAQ / 版本历史）
 ├── privacy_policy.html         # ScanQR 隐私政策（中文）
 ├── privacy_policy.en-US.html   # ScanQR 隐私政策（英文）
 ├── 404.html                    # 404 页面
-└── assets/css/main.css         # 全站共享样式
+└── assets/
+    ├── css/main.css            # 全站共享样式
+    └── js/main.js              # 滚动渐入动画
 ```
 
 ## 本地预览

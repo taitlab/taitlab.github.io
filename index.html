@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TaitLab · 用代码打磨体验</title>
   <meta name="description" content="TaitLab 个人品牌站：独立开发者的 App 作品集，现有序列产品 ScanQR 等。">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
   <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 <body>
@@ -15,8 +15,11 @@
     <div class="container nav-inner">
       <a class="brand" href="/">TaitLab</a>
       <nav class="site-nav">
+        <a href="/">首页</a>
         <a href="/#projects">项目</a>
+        <a href="/#process">流程</a>
         <a href="/#about">关于</a>
+        <a href="/#changelog">动态</a>
         <a href="/#contact">联系</a>
       </nav>
     </div>
@@ -34,6 +37,30 @@
     </div>
   </section>
 
+  <!-- 数字概览 -->
+  <section class="section stats-section">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-num">1+</span>
+          <span class="stat-label">上线应用</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">本地优先</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">0</span>
+          <span class="stat-label">广告打扰</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">迭代热情</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 项目 -->
   <section class="section" id="projects">
     <div class="container">
@@ -44,17 +71,138 @@
           <span class="tag">App · 效率工具</span>
           <h3>ScanQR</h3>
           <p>简洁强大的二维码与条形码工具：极速扫码、离线生成、历史记录一目了然。</p>
+          <div class="tech-pills">
+            <span class="pill">Flutter</span>
+            <span class="pill">Material 3</span>
+            <span class="pill">Local-first</span>
+          </div>
           <a class="more" href="/projects/scanqr/">查看项目 →</a>
         </div>
         <div class="card soon project-card">
           <span class="tag">规划中</span>
-          <h3>下一个想法</h3>
-          <p>正在孵化中的新项目，围绕日常效率与创作工具。敬请期待。</p>
+          <h3>笔记同步</h3>
+          <p>围绕 Markdown 的轻量笔记工具，支持端到端加密同步，离线可用。</p>
+          <div class="tech-pills">
+            <span class="pill">Rust</span>
+            <span class="pill">CRDT</span>
+          </div>
         </div>
         <div class="card soon project-card">
           <span class="tag">开源</span>
           <h3>组件沉淀</h3>
           <p>把项目中打磨的通用能力逐步开源，敬请期待仓库更新。</p>
+          <div class="tech-pills">
+            <span class="pill">Dart</span>
+            <span class="pill">TypeScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- 开发流程 -->
+  <section class="section" id="process" style="padding-top: 20px;">
+    <div class="container">
+      <h2>开发流程</h2>
+      <p class="lead">从想法到上线，每一步都有章法。</p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>01 · 需求验证</h3>
+            <p>从自身痛点出发，调研同类工具，确认「值得做」再动手。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>02 · 原型设计</h3>
+            <p>Figma 快速出原型，聚焦核心路径，砍掉一切非必要交互。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>03 · 敏捷开发</h3>
+            <p>Flutter 跨端实现，持续集成，每个里程碑都产出可用版本。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>04 · 打磨发布</h3>
+            <p>内部测试 → 灰度验证 → 正式上架，上线后持续收集反馈迭代。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技术栈 -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <h2>技术栈</h2>
+      <p class="lead">选择合适的工具，而非追逐潮流。</p>
+      <div class="grid cols-3">
+        <div class="card">
+          <span class="icon">📱</span>
+          <h3>前端 & 跨端</h3>
+          <p>Flutter / Dart 主力开发，Material 3 & Cupertino 双风格适配；偶尔用 Compose Multiplatform 验证 Kotlin 侧方案。</p>
+        </div>
+        <div class="card">
+          <span class="icon">🛠</span>
+          <h3>后端 & 基建</h3>
+          <p>本地优先架构，尽量不引入服务端。需要同步时倾向 Supabase / Cloudflare Workers + SQLite。</p>
+        </div>
+        <div class="card">
+          <span class="icon">🧪</span>
+          <h3>质量 & 工具</h3>
+          <p>GitHub Actions CI/CD，fastlane 自动打包，Sentry 崩溃监控；测试优先覆盖核心业务路径。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设计原则 -->
+  <section class="section" id="principles" style="padding-top: 20px;">
+    <div class="container">
+      <h2>设计原则</h2>
+      <p class="lead">做产品时始终遵循的几条铁律。</p>
+      <div class="principles-grid">
+        <div class="principle-item fade-in">
+          <span class="principle-num">01</span>
+          <div class="principle-body">
+            <h3>少即是多</h3>
+            <p>每个版本都在做减法。如果一个功能不能让用户更高效，那它就不该存在。</p>
+          </div>
+        </div>
+        <div class="principle-item fade-in">
+          <span class="principle-num">02</span>
+          <div class="principle-body">
+            <h3>尊重用户时间</h3>
+            <p>打开即能用，无需教程、无需等待加载、无需注册。3 秒内完成核心操作。</p>
+          </div>
+        </div>
+        <div class="principle-item fade-in">
+          <span class="principle-num">03</span>
+          <div class="principle-body">
+            <h3>隐私不可妥协</h3>
+            <p>本地优先不是口号，是架构决策。不收集遥测数据，不申请多余权限。</p>
+          </div>
+        </div>
+        <div class="principle-item fade-in">
+          <span class="principle-num">04</span>
+          <div class="principle-body">
+            <h3>离线是基本权利</h3>
+            <p>没有网络不是异常场景。所有核心功能必须 100% 离线可用。</p>
+          </div>
+        </div>
+        <div class="principle-item fade-in">
+          <span class="principle-num">05</span>
+          <div class="principle-body">
+            <h3>买断而非订阅</h3>
+            <p>工具类应用不应该变成「月租」。一次付费、永久使用，才是对用户劳动成果的尊重。</p>
+          </div>
         </div>
       </div>
     </div>
@@ -85,6 +233,44 @@
     </div>
   </section>
 
+  <!-- 更新日志 -->
+  <section class="section" id="changelog" style="padding-top: 20px;">
+    <div class="container">
+      <h2>近期动态</h2>
+      <p class="lead">持续迭代，小步快跑。</p>
+      <div class="changelog-list">
+        <div class="changelog-item">
+          <span class="changelog-date">2026-12</span>
+          <div class="changelog-body">
+            <strong>ScanQR v1.2</strong>
+            <span>新增批量扫描模式、Wi-Fi 码离线生成、历史记录搜索优化。</span>
+          </div>
+        </div>
+        <div class="changelog-item">
+          <span class="changelog-date">2026-10</span>
+          <div class="changelog-body">
+            <strong>ScanQR v1.1</strong>
+            <span>支持条形码识别增强、深色模式适配、导出码图分辨率提升。</span>
+          </div>
+        </div>
+        <div class="changelog-item">
+          <span class="changelog-date">2026-08</span>
+          <div class="changelog-body">
+            <strong>ScanQR v1.0</strong>
+            <span>首个正式版发布，上线扫码、生成、历史三大核心模块。</span>
+          </div>
+        </div>
+        <div class="changelog-item">
+          <span class="changelog-date">2026-06</span>
+          <div class="changelog-body">
+            <strong>品牌站上线</strong>
+            <span>TaitLab 官网部署至 GitHub Pages，项目文档与隐私政策同步发布。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 联系 -->
   <section class="section" id="contact" style="padding-top: 20px;">
     <div class="container">
@@ -93,6 +279,20 @@
       <div class="cta-row">
         <a class="btn btn-primary" href="mailto:tait.hello@gmail.com">tait.hello@gmail.com</a>
         <a class="btn btn-primary" href="https://github.com/taitLab" style="background: var(--surface); color: var(--text); border: 1px solid var(--border);">GitHub</a>
+        <a class="btn btn-primary" href="https://x.com/taitlab" style="background: var(--surface); color: var(--text); border: 1px solid var(--border);">X / Twitter</a>
+      </div>
+      <div style="height: 32px;"></div>
+      <div class="grid cols-2" style="max-width: 680px; margin: 0 auto;">
+        <div class="card" style="text-align: center;">
+          <span class="icon">💡</span>
+          <h3>产品建议</h3>
+          <p>功能建议或体验吐槽，都欢迎来信。好的反馈会直接进入下个迭代。</p>
+        </div>
+        <div class="card" style="text-align: center;">
+          <span class="icon">🤝</span>
+          <h3>商务合作</h3>
+          <p>联合推广、定制开发、技术顾问等合作形式均可探讨。</p>
+        </div>
       </div>
     </div>
   </section>
@@ -103,6 +303,8 @@
       <span><a href="/privacy_policy.html">隐私政策</a> · <a href="/privacy_policy.en-US.html">Privacy Policy</a></span>
     </div>
   </footer>
+
+  <script src="/assets/js/main.js"></script>
 
 </body>
 </html>

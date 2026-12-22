@@ -36,7 +36,7 @@ npx serve .
 
 ## 部署
 
-推送到 `main` 后由 GitHub Actions（`.github/workflows/pages-deploy.yml`）自动发布到 GitHub Pages，域名 `maim.tech`。
+推送到 `main` 后由 GitHub Actions（`.github/workflows/pages-deploy.yml`）自动发布到 GitHub Pages。
 
 ## License
 

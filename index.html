@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TaitLab · 用代码打磨体验</title>
   <meta name="description" content="TaitLab 个人品牌站：独立开发者的 App 作品集，现有序列产品 ScanQR 等。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TaitLab · 用代码打磨体验">
+  <meta property="og:description" content="独立开发者品牌，专注打造小而美的移动应用。">
+  <meta property="og:image" content="/assets/img/og-cover.webp">
+  <meta property="og:url" content="https://taitlab.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="/assets/img/og-cover.webp">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
   <link rel="stylesheet" href="/assets/css/main.css">
 </head>
@@ -67,7 +74,10 @@
       <h2>项目作品</h2>
       <p class="lead">每一个项目都从真实需求出发。</p>
       <div class="grid cols-3">
-        <div class="card project-card">
+        <div class="card project-card project-card-image">
+          <div class="card-thumb" aria-hidden="true">
+            <img src="/assets/img/scanqr-showcase.webp" alt="" loading="lazy" decoding="async">
+          </div>
           <span class="tag">App · 效率工具</span>
           <h3>ScanQR</h3>
           <p>简洁强大的二维码与条形码工具：极速扫码、离线生成、历史记录一目了然。</p>
@@ -213,21 +223,26 @@
     <div class="container">
       <h2>关于 TaitLab</h2>
       <p class="lead">Lab 意为实验室——保持好奇，动手验证。</p>
-      <div class="grid cols-3">
-        <div class="card">
-          <span class="icon">✦</span>
-          <h3>产品理念</h3>
-          <p>好的工具应当退居幕后：不打扰、不炫技，安静地帮你把事情做完。</p>
-        </div>
-        <div class="card">
-          <span class="icon">⚙</span>
-          <h3>技术取向</h3>
-          <p>偏好跨平台与本地优先（Local-first）架构，重视隐私、性能与离线可用性。</p>
-        </div>
-        <div class="card">
-          <span class="icon">✉</span>
-          <h3>开放合作</h3>
-          <p>欢迎产品反馈、合作意向与技术交流，来信都会尽快回复。</p>
+      <div class="about-split">
+        <figure class="about-image" aria-hidden="true">
+          <img src="/assets/img/developer-desk.webp" alt="" loading="lazy" decoding="async">
+        </figure>
+        <div class="grid cols-3 about-cards">
+          <div class="card">
+            <span class="icon">✦</span>
+            <h3>产品理念</h3>
+            <p>好的工具应当退居幕后：不打扰、不炫技，安静地帮你把事情做完。</p>
+          </div>
+          <div class="card">
+            <span class="icon">⚙</span>
+            <h3>技术取向</h3>
+            <p>偏好跨平台与本地优先（Local-first）架构，重视隐私、性能与离线可用性。</p>
+          </div>
+          <div class="card">
+            <span class="icon">✉</span>
+            <h3>开放合作</h3>
+            <p>欢迎产品反馈、合作意向与技术交流，来信都会尽快回复。</p>
+          </div>
         </div>
       </div>
     </div>
